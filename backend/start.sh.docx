@@ -1,0 +1,8 @@
+#!/bin/sh
+# Run database initialization
+echo "Initializing database..."
+python init_db.py
+
+# Start the backend server
+echo "Starting server on port 7860..."
+uvicorn app.main:app --host 0.0.0.0 --port 7860

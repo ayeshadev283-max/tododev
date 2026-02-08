@@ -1,0 +1,12 @@
+{
+  "name": "chattodo-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for the Todo Chatbot",
+  "main": "index.js",
+  "scripts": {
+    "build": "mkdir -p build && echo '<h1>Frontend is building...</h1>' > build/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

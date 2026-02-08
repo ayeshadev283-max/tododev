@@ -1,0 +1,40 @@
+# General ignores
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Python ignores
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# Node.js ignores
+node_modules/
+dist/
+build/
+*.log
+.env*
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Docker ignores (common patterns, specific Dockerfile* not included as they are source)
+*.log*
+coverage/
+
+# Kubernetes/Helm ignores
+*.secret.yaml
+secrets/
+.kube/
+kubeconfig*
+*.key
+*.crt
+.helmignore
